@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCAN 网关</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif;
+            color: #193230;
+            background:
+                radial-gradient(circle at top left, rgba(191, 90, 34, 0.18), transparent 28%),
+                radial-gradient(circle at top right, rgba(15, 118, 110, 0.18), transparent 22%),
+                linear-gradient(180deg, #f8efe3 0%, #eee2d2 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        main {
+            max-width: 760px;
+            padding: 32px;
+            border-radius: 24px;
+            background: rgba(255, 251, 245, 0.92);
+            box-shadow: 0 20px 48px rgba(25, 50, 48, 0.12);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.05;
+        }
+
+        p {
+            margin: 0 0 14px;
+            line-height: 1.7;
+        }
+
+        code,
+        a {
+            color: #0f766e;
+            font-weight: 600;
+        }
+
+        .card {
+            margin-top: 22px;
+            padding: 18px;
+            border: 1px solid rgba(25, 50, 48, 0.12);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.82);
+        }
+    </style>
+</head>
+<body>
+<main>
+    <p>GCAN Java 网关</p>
+    <h1>前端已迁移到 Vue。</h1>
+    <p>
+        当前 Spring Boot 服务只负责 API 网关能力。请从 <code>frontend-vue/</code> 启动独立的 Vue 前端，
+        然后访问 <a href="http://127.0.0.1:5173/">http://127.0.0.1:5173/</a>。
+    </p>
+    <div class="card">
+        <p>后端健康检查接口：<code>/api/system/health</code></p>
+        <p>前端启动命令：<code>.\start-frontend.ps1</code></p>
+    </div>
+</main>
+</body>
+</html>

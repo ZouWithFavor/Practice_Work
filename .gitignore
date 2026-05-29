@@ -1,0 +1,53 @@
+# Local environments and dependency caches
+.venv/
+.runtime/
+.m2repo/
+java-backend/.m2/
+java-backend/.m2repo/
+frontend-vue/node_modules/
+frontend-vue/.npm-cache/
+
+# Build outputs
+java-backend/target/
+frontend-vue/dist/
+build/
+dist/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime logs and temporary files
+runtime-logs/
+*.log
+*.tmp
+*.pid
+frontend-vue/vite.out.log
+frontend-vue/vite.err.log
+
+# Large data/model artifacts
+project-data/
+artifacts/*
+!artifacts/.gitkeep
+checkpoints/
+reports/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.jsonl
+*.csv
+
+# Local IDE/editor state
+.idea/
+.vs/
+.vscode/
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+!frontend-vue/.env.example
