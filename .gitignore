@@ -27,8 +27,7 @@ runtime-logs/
 frontend-vue/vite.out.log
 frontend-vue/vite.err.log
 
-# Large data/model artifacts
-project-data/
+# Large model artifacts
 artifacts/*
 !artifacts/.gitkeep
 checkpoints/
@@ -40,6 +39,10 @@ reports/
 *.safetensors
 *.jsonl
 *.csv
+
+# Dataset files are tracked through Git LFS.
+!project-data/
+!project-data/**
 
 # Local IDE/editor state
 .idea/
